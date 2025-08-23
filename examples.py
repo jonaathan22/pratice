@@ -38,3 +38,15 @@ myFunc(7, 3)
 myFunc(4, 3)
 print(myFunc(2, 3))
 print(myFunc(9, 3))
+
+
+
+def jojo():
+    global x
+    x = "awesome"
+    print("python it is " + x)
+    return x
+jojo()
+
+b = "Hello, World!"
+print(b[11:-12])
